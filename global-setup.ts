@@ -1,6 +1,5 @@
 import lambdaTunnel from '@lambdatest/node-tunnel';
-
-const tunnelInstance = new lambdaTunnel.Tunnel();
+import {tunnelInstance} from './utils';
 
 const tunnelArguments: Record<string, any> = {
   user: process.env.LT_USERNAME,
