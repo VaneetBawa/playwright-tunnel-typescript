@@ -1,6 +1,6 @@
 import lambdaTunnel from '@lambdatest/node-tunnel';
 
-const tunnelInstance = new lambdaTunnel.Tunnel();
+import {tunnelInstance} from './utils';
 
 export default async function globalTeardown() {
   return new Promise<void>((resolve, reject) => {
